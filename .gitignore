@@ -1,0 +1,12 @@
+.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+dist/
+db.sqlite3
+.vscode/
+/.github/modernize/
