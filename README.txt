@@ -21,3 +21,6 @@ account; after logging in, the session is restored when the page is refreshed.
 This configuration is for local development and college demonstrations. Do
 not deploy it publicly without setting production secrets, DEBUG=False, HTTPS,
 and production-appropriate host, cookie, and DJANGO_CSRF_TRUSTED_ORIGINS settings.
+## 🌐 Live Demo
+
+[![Launch FarmFit](https://img.shields.io/badge/Launch-FarmFit-green?style=for-the-badge)](https://farm-fit-gilt.vercel.app/)
